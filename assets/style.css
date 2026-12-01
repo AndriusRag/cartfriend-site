@@ -27,3 +27,9 @@ li{margin:4px 0}
 .links a span{color:var(--muted);font-size:14px}
 footer{color:var(--muted);font-size:13px;text-align:center;padding:0 16px 32px}
 .steps li{margin:8px 0}
+.join{display:flex;flex-direction:column;gap:6px;text-align:center}
+.button{display:block;background:var(--brand);color:#fff;text-decoration:none;font-weight:600;border-radius:12px;padding:14px 16px}
+.button:hover{background:var(--brand-dark)}
+.button.secondary{background:transparent;color:var(--brand-dark);border:1.5px solid var(--brand);margin-top:12px}
+.hint{color:var(--muted);font-size:14px;margin:4px 0 0}
+.hint.center{text-align:center;margin-top:16px}
