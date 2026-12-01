@@ -1,0 +1,16 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.cartfriend.app",
+      "sha256_cert_fingerprints": [
+        "60:B0:4F:3B:97:57:22:B6:02:00:E4:F5:CF:AA:5B:1F:B7:BB:77:53:1D:A1:45:9B:CD:F1:C2:C7:AE:E5:BE:D8",
+        "76:3C:79:58:F1:5F:A9:8B:F1:AC:E5:B5:71:4C:FA:61:6D:76:AC:B9:B1:49:82:1B:77:3B:1E:0B:1E:84:72:92",
+        "75:EB:AD:1F:8C:6F:29:D9:44:C3:B4:AD:9D:E1:41:44:31:AE:DA:56:C0:47:89:A1:FF:D2:E4:8E:16:98:31:B7"
+      ]
+    }
+  }
+]
