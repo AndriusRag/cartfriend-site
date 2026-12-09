@@ -10,7 +10,7 @@
 <header><div class="wrap"><img data-logo alt=""><a class="name" href="index.html">CartFriend</a><nav><a href="index.html">Home</a><a href="privacy.html">Privacy</a><a href="delete-account.html">Delete account</a><a href="support.html">Support</a><a href="lt/privacy.html" hreflang="lt" lang="lt">LT</a></nav></div></header>
 <main><div class="wrap">
 <h1>Privacy policy</h1>
-<p class="updated">Last updated: 6 December 2026</p>
+<p class="updated">Last updated: 9 December 2026</p>
 <div class="card">
 <h2>Who we are</h2>
 <p>CartFriend is a shared family shopping list app for Android and iOS. It is developed and run by <span data-owner>Andrius Ragelis</span>, based in Vilnius, Lithuania, who is the data controller for the personal data described here. Contact: <span data-email></span>.</p>
@@ -19,6 +19,7 @@
 <li>We keep only what the app needs to work: your account, your family, your shopping lists and any item photos you add.</li>
 <li>No ads, no analytics or tracking tools, and we never sell your data.</li>
 <li>Your data is stored in the EU (Google Cloud, Finland).</li>
+<li>Shop suggestions are optional: if you turn them on, your location is used only while the app is open, to find the shop you’re in, and is never stored.</li>
 <li>You can delete your account and data at any time, right in the app.</li>
 </ul>
 </div>
@@ -29,17 +30,21 @@
 <li><strong>Family:</strong> which family you belong to, your role (admin or member) and invitation links you create.</li>
 <li><strong>Shopping lists:</strong> list names, items, item descriptions, priorities, statuses and who is buying each item.</li>
 <li><strong>Item photos (optional):</strong> if you add a photo to an item, we store a resized copy and a small thumbnail. Photos are re-encoded on upload, which removes hidden metadata such as location. Only one photo is kept per item; replacing or removing it deletes the old one.</li>
+<li><strong>Location (optional):</strong> if you turn on shop suggestions, each time you open the app it sends your phone’s current position to our server once, to find the shops you’re at. The position is used only for that lookup: it is not stored, not written to our logs and never shown to your family. The app never reads your location in the background. Whether the feature is on and the shops you choose to skip are kept only on your phone. You can turn it off in Settings → At the shop, or take away the location permission in your phone’s settings.</li>
 <li><strong>Usage counters:</strong> how many photos and photo scans each account makes per day, so we can apply fair-use limits.</li>
 <li><strong>Password reset (optional):</strong> if you use “Forgot password?”, we email a 6-digit code to your account’s address. We store the code only as a secure hash; it works for 15 minutes and a few tries.</li>
 <li><strong>Sign-in sessions:</strong> the app keeps sign-in tokens in your device's secure storage. Our server keeps a hashed refresh token so you stay signed in, for up to 30 days.</li>
 <li><strong>Technical logs:</strong> when the app talks to our server, our hosting provider records standard request information such as IP address, time and the address requested. We use it to keep the service secure (for example, to limit repeated login attempts) and to fix errors.</li>
 </ul>
-<p>The app uses your camera or photo library only when you choose to add a photo to an item, and only the photo you pick is uploaded. We do not access your contacts, location or files.</p>
+<p>The app uses your camera or photo library only when you choose to add a photo to an item, and only the photo you pick is uploaded. We do not access your contacts or files, and use your location only for shop suggestions as described above.</p>
+<h2>Shop data</h2>
+<p>The shops the app suggests (names, types, addresses and positions) come from OpenStreetMap, © OpenStreetMap contributors, available under the Open Database License (ODbL). This is public map data about shops, not data about you.</p>
 <h2>Photo scanning with AI (optional)</h2>
 <p>When you ask the app to fill in an item from a photo, that photo is sent to Google’s Gemini model on Vertex AI (Google Cloud, EU) to suggest the item’s name and details. Google processes it on our behalf as a data processor; it does not use your photos to train its models. You can always edit or discard the suggestion. If you don’t use this feature, no photo is sent for analysis.</p>
 <h2>How we use it</h2>
 <ul>
 <li>To provide the app: sign you in, share lists within your family and show who is buying what, store item photos and suggest item details from a photo when you ask (necessary to provide the service you asked for).</li>
+<li>To show what you can buy in the shop you’re in, only if you turn shop suggestions on and allow location access (your consent, which you can withdraw at any time).</li>
 <li>To keep the service secure and working, prevent abuse and fix errors (our legitimate interest).</li>
 </ul>
 <h2>Who can see your data</h2>
