@@ -2,10 +2,8 @@
 // (app not installed, or a messenger's in-app browser). It never shows the family: the token
 // is only handed to the app.
 (function () {
-  // The App Store listing (numeric Apple ID from App Store Connect). Empty until the app is
-  // public: iPhone users then get the TestFlight hint instead of a store button.
-  // CartFriend's Apple ID is 6854105943: set it here once the app is live on the App Store.
-  const APP_STORE_ID = '';
+  // CartFriend's App Store listing (numeric Apple ID from App Store Connect).
+  const APP_STORE_ID = '6854105943';
   const ios = /iPhone|iPad|iPod/.test(navigator.userAgent) ||
       (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
   const lt = (navigator.language || '').toLowerCase().startsWith('lt');
@@ -16,7 +14,6 @@
     openHint: 'Turite programėlę? Bakstelėkite, kad atidarytumėte kvietimą joje.',
     get: 'Atsisiųsti CartFriend iš Google Play',
     getIos: 'Atsisiųsti CartFriend iš App Store',
-    getHintTestFlight: 'Naujas CartFriend naudotojas? Kol programėlė testuojama, ją įdiegsite per TestFlight pagal gautą kvietimą. Tada prisijunkite ir dar kartą bakstelėkite kvietimo nuorodą.',
     getHint: 'Naujas CartFriend naudotojas? Įdiekite, prisijunkite ir dar kartą bakstelėkite kvietimo nuorodą.',
     expiry: 'Kvietimas galioja vieną kartą ir tik 24 valandas. Jei jis nebeveikia, paprašykite naujo.',
     docTitle: 'Prisijunkite prie šeimos CartFriend programėlėje',
@@ -26,7 +23,6 @@
   } : null;
   const en = {
     getIos: 'Get CartFriend on the App Store',
-    getHintTestFlight: 'New to CartFriend? While the app is in testing, install it from your TestFlight invitation, sign in, then tap the invitation link again.',
   };
   const t = function (key) { return (text && text[key]) || en[key]; };
   if (text) {
@@ -55,13 +51,8 @@
     // On iPhone the app registers cartfriend://; a cartfriendapp.com link tapped here would
     // just reload this page (Universal Links don't fire within the same site).
     open.href = 'cartfriend://join?t=' + token;
-    if (APP_STORE_ID) {
-      get.href = 'https://apps.apple.com/app/id' + APP_STORE_ID;
-      get.textContent = t('getIos');
-    } else {
-      get.style.display = 'none';
-      get.nextElementSibling.textContent = t('getHintTestFlight');
-    }
+    get.href = 'https://apps.apple.com/app/id' + APP_STORE_ID;
+    get.textContent = t('getIos');
     return;
   }
   // An Android intent opens the app even inside in-app browsers that don't follow App Links,
