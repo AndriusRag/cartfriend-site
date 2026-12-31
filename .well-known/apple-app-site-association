@@ -1,0 +1,14 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["H2DK6HA9N7.com.cartfriend.app"],
+        "components": [
+          { "/": "/join", "comment": "Family invitation links" },
+          { "/": "/join/", "comment": "Family invitation links" },
+          { "/": "/join.html", "comment": "Family invitation links" }
+        ]
+      }
+    ]
+  }
+}
