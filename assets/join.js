@@ -4,6 +4,7 @@
 (function () {
   // The App Store listing (numeric Apple ID from App Store Connect). Empty until the app is
   // public: iPhone users then get the TestFlight hint instead of a store button.
+  // CartFriend's Apple ID is 6854105943: set it here once the app is live on the App Store.
   const APP_STORE_ID = '';
   const ios = /iPhone|iPad|iPod/.test(navigator.userAgent) ||
       (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
